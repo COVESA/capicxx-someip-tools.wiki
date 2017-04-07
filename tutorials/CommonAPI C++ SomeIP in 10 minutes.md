@@ -1,16 +1,19 @@
 ## CommonAPI C++ in 10 minutes (with SOME/IP)
 
 ### Table of contents
-[Step 1: Preparation / Prerequisites](#Step 1: Preparation / Prerequisites)
-[Step 2: Build the CommonAPI Runtime Library](#Step 2: Build the CommonAPI Runtime Library)
-[Step 3: Build the CommonAPI SOME/IP Runtime Library](#Step 3: Build the CommonAPI SOME/IP Runtime Library)
-[Step 4: Write the Franca file and generate code](#Step 4: Write the Franca file and generate code)
-[Step 5: Write the client and the service application](#Step 5: Write the client and the service application)
-[Step 6: Build and run](#Step 6: Build and run)
+[Step 1 & 2: Preparation / Prerequisites](#step12)  
+[Step 3: Build the CommonAPI SOME/IP Runtime Library](#step3)  
+[Step 4: Write the Franca file and generate code](#step4)  
+[Step 5: Write the client and the service application](#step5)  
+[Step 6: Build and run](#step6)  
+
+<a name="step12"/>
 
 #### Step 1 & 2: Preparation / Prerequisites
 
 The following description is tested with CommonAPI 3.1.10 and assumes that you use a standard Linux distribution (I tested it with Xubuntu 14.04) and that you have installed git and (CMake >=2.8). Please note that the  code generators need the java 8 runtime environment. If you didn't pass the instructions of the page "CommonAPI C++ D-Bus in 10 minutes" then do now step 2 in order to get and build the CommonAPI runtime library.
+
+<a name="step3"/>
 
 #### Step 3: Build the CommonAPI SOME/IP Runtime Library
 
@@ -74,6 +77,8 @@ $ cd capicxx-someip-runtime
 
 As with D-Bus we do not install the CommonAPI C++ SOME/IP library, the library `libCommonAPI-SomeIP.so` is (should be :sweat_drops:) just in the actual build directory.
 
+<a name="step4"/>
+
 #### Step 4: Write the Franca file and generate code
 
 Now follow again the instructions of the page "CommonAPI C++ D-Bus in 10 minutes", Step 4:
@@ -126,9 +131,13 @@ $ cd src-gen/v1/commonapi
 HelloWorld.hpp HelloWorldSomeIPDeployment.cpp HelloWorldSomeIPProxy.hpp HelloWorldStubDefault.cpp HelloWorldProxyBase.hpp HelloWorldSomeIPDeployment.hpp HelloWorldSomeIPStubAdapter.cpp HelloWorldStubDefault.hpp HelloWorldProxy.hpp HelloWorldSomeIPProxy.cpp HelloWorldSomeIPStubAdapter.hpp HelloWorldStub.hpp
 ```
 
+<a name="step5"/>
+
 #### Step 5: Write the client and the service application
 
 It's CommonAPI C++ :clap: Just follow step 5 of "CommonAPI C++ D-Bus in 10 minutes". There is no difference.
+
+<a name="step6"/>
 
 #### Step 6: Build and run
 
