@@ -28,16 +28,7 @@ Just as CommonAPI C++ D-Bus requires the D-Bus library libdbus, the SOME/IP bind
 $ git clone https://github.com/GENIVI/vsomeip.git
 ```
 
-Before you can go ahead with compiling vsomeip you must ensure that the prerequisites are fulfilled. vsomeip uses the standard cross-platform C++ library Boost.Asio for the implementation of some core network functions. Before you can compile the vsomeip library make sure that Boost is installed on your system. You can follow the installation instructions at http://www.boost.org/doc/libs/1_59_0/more/getting_started/unix-variants.html, but if you have an Ubuntu platform it is easier to install it with the package manager APT (see also the README on https://github.com/GENIVI/vsomeip):
-
-- Ubuntu 14.04:
--- sudo apt-get install libboost-system1.54-dev libboost-thread1.54-dev libboost-log1.54-dev
-- Ubuntu 12.04: a PPA is necessary to use version 1.54 of Boost:
--- URL: https://launchpad.net/~boost-latest/+archive/ubuntu/ppa
--- sudo add-apt-repository ppa:boost-latest/ppa
--- sudo apt-get install libboost-system1.54-dev libboost-thread1.54-dev libboost-log1.54-dev
-
-When Boost has been successfuly installed, you can build vsomeip without further difficulty as usual:
+Before you can go ahead with compiling vsomeip you must ensure that the prerequisites are fulfilled. vsomeip uses the standard cross-platform C++ library Boost.Asio for the implementation of some core network functions. Before you can compile the vsomeip library make sure that Boost (1.55 - 1.65) is installed on your system. You can follow the installation instructions at http://www.boost.org/doc/libs/1_59_0/more/getting_started/unix-variants.html, but if you have an Ubuntu platform it is easier to install it with the package manager APT (see also the README on https://github.com/GENIVI/vsomeip). When Boost has been successfuly installed, you can build vsomeip without further difficulty as usual:
 
 ```bash
 $ cd vsomeip
