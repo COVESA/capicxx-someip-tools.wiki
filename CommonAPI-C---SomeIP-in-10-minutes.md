@@ -70,7 +70,7 @@ Based on this deployment specification it is possible to write the deployment pa
 import "platform:/plugin/org.genivi.commonapi.someip/deployment/CommonAPI-4-SOMEIP_deployment_spec.fdepl"
 import "HelloWorld.fidl"
 
-define org.genivi.commonapi.someip.deployment for interface commonapi.examples.HelloHelloWorld {
+define org.genivi.commonapi.someip.deployment for interface commonapi.examples.HelloWorld {
     SomeIpServiceID = 4660
 
     method sayHello {
@@ -86,7 +86,7 @@ define org.genivi.commonapi.someip.deployment for interface commonapi.examples.H
 }
 
 define org.genivi.commonapi.someip.deployment for provider as Service {
-    instance commonapi.examples.HelloHelloWorld {
+    instance commonapi.examples.HelloWorld {
         InstanceId = "commonapi.examples.HelloWorld"
         
         SomeIpInstanceID = 4660
@@ -125,6 +125,8 @@ Since you must have installed CMake in order to build the CommonAPI runtime libr
 
 ```cmake
 cmake_minimum_required(VERSION 2.8)
+
+set(PRJ_NAME HelloWorld)
 
 set(CMAKE_VERBOSE_MAKEFILE on)
 
